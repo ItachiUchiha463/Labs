@@ -1,0 +1,10 @@
+C:\Users\PC\source\repos\MatMet_LW@\MatMet_LW@\bin\Debug\MatMet_LW@.exe.config
+C:\Users\PC\source\repos\MatMet_LW@\MatMet_LW@\bin\Debug\MatMet_LW@.exe
+C:\Users\PC\source\repos\MatMet_LW@\MatMet_LW@\bin\Debug\MatMet_LW@.pdb
+C:\Users\PC\source\repos\MatMet_LW@\MatMet_LW@\obj\Debug\MatMet_LW@.csproj.AssemblyReference.cache
+C:\Users\PC\source\repos\MatMet_LW@\MatMet_LW@\obj\Debug\MatMet_LW_.Form1.resources
+C:\Users\PC\source\repos\MatMet_LW@\MatMet_LW@\obj\Debug\MatMet_LW_.Properties.Resources.resources
+C:\Users\PC\source\repos\MatMet_LW@\MatMet_LW@\obj\Debug\MatMet_LW@.csproj.GenerateResource.cache
+C:\Users\PC\source\repos\MatMet_LW@\MatMet_LW@\obj\Debug\MatMet_LW@.csproj.CoreCompileInputs.cache
+C:\Users\PC\source\repos\MatMet_LW@\MatMet_LW@\obj\Debug\MatMet_LW@.exe
+C:\Users\PC\source\repos\MatMet_LW@\MatMet_LW@\obj\Debug\MatMet_LW@.pdb
